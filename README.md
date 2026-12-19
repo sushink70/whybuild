@@ -18,3 +18,8 @@ Why there is still room to build yours
 
 Most existing wrappers are generic and only read the terminal output. Because compiler errors (especially in Rust) often depend on surrounding code context, a wrapper that automatically reads the referenced file lines (like main.rs:1:6 from your example) alongside stderr before querying the AI would be significantly more accurate than what is currently out there. [1] (https://dev.to/harshana_jay/i-built-a-cli-that-explains-terminal-errors-with-a-local-llm-dof)
 Are you planning to build this as a personal learning project or publish it as an open-source tool? I can help you design the architecture (like parsing file paths from stderr to grab code context) if you'd like.
+
+https://github.com/Aelthorim/why
+https://github.com/yashsonawane25/ErrGuard-AI-Powered-DevOps-Troubleshooting-CLI
+https://github.com/github/copilot-cli
+https://github.com/nvbn/thefuck
